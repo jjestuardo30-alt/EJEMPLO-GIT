@@ -24,11 +24,17 @@ public class Main {
                 resultado = num1 + num2;
                 System.out.println("El resultado es: " + resultado);
                 break;
-        
+
+            case 2:
+                resultado = num1 - num2;
+                System.out.println("El resultado es: " + resultado);
+            
             default:
-                System.out.println("Opcion invalida" );
+                System.out.println("opcion invalida" );     
+
                 break;
-        }
+
+            }  
         
 
 
