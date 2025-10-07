@@ -16,6 +16,21 @@ public class Main {
         System.out.println("1 - suma");
         System.out.println("2 - resta");
 
+        int opcion = scanner.nextInt();
+        double resultado;
+
+        switch (opcion) {
+            case 1:
+                resultado = num1 + num2;
+                System.out.println("El resultado es: " + resultado);
+                break;
+        
+            default:
+                System.out.println("Opcion invalida" );
+                break;
+        }
+        
+
 
 
     }
