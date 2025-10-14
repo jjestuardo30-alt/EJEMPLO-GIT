@@ -15,6 +15,7 @@ public class Main {
         System.out.println("Selecciona operacion: ");
         System.out.println("1 - suma");
         System.out.println("2 - resta");
+        System.out.println("3 - multiplicacion");
 
         int opcion = scanner.nextInt();
         double resultado;
@@ -28,6 +29,9 @@ public class Main {
             case 2:
                 resultado = num1 - num2;
                 System.out.println("El resultado es: " + resultado);
+            case 3:
+                  resultado = num1 * num2;
+                System.out.println("El resultado es: " + resultado);    
             
             default:
                 System.out.println("opcion invalida" );     
